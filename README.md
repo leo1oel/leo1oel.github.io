@@ -5,7 +5,7 @@ A plain static site: no build step, no dependencies.
 ```
 index.html   page markup + all illustrations (inline SVG)
 style.css    styles and animations
-script.js    interactions (islands, night watch, whale, serpent, compass, ship, bottle, filters)
+script.js    interactions (islands, whale, serpent, compass, ship, bottle, filters)
 favicon.svg  compass-rose favicon
 cv.pdf       the CV the page links to
 .nojekyll    tells GitHub Pages to serve the files as-is
@@ -53,7 +53,7 @@ The previous layout is kept in `v1-backup/`.
 
 Content follows `cv.pdf`: Overview, Experience, Education, Publications, Projects and Honours are kept in step with it.
 
-The chart is always shown in daylight (no night mode).
+The chart is always shown in daylight; there is no night mode.
 
 `motion.js` adds the feedback layer: a small ink ripple on every press (water rings on the chart), section titles that copy their link, email links that also copy the address, rows that flash when clicked, scroll reveals, popover entrances and the current section underlined in the nav. All travel is turned off under `prefers-reduced-motion`.
 Course projects are folded under "Course projects (5)" in Projects.

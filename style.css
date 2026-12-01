@@ -1,6 +1,6 @@
 /* Yiming Liu — homepage, design system v1.3.
    Tokens mirror the Paper file's design tokens. Six type sizes: 60 / 34 / 22 / 17 / 15 / 12.
-   Night mode follows the visitor's local time (19:00 to 06:00) and only darkens the chart. */
+   The chart is always drawn in daylight. */
 :root{
   --color-paper:#F3EBDD; --color-paper-raised:#FBF4E2; --color-parchment:#EEDFBC;
   --color-ink:#2A2320; --color-ink-2:#4E4238; --color-ink-3:#6A5B4E;
@@ -359,11 +359,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .ihit.sel .coast{stroke:#C0504D;stroke-width:2}
 .veil{opacity:0;transition:opacity 1.2s ease;pointer-events:none}
 .nightonly{opacity:0;transition:opacity 1.2s ease;pointer-events:none}
-.night .veil{opacity:.62}
-.night .nightonly{opacity:1}
-.on.night .tw{animation:tw 2.4s ease-in-out infinite}
 .beam{opacity:.55;transition:opacity 1s}
-.night .beam{opacity:1}
 .rose.ra{animation:spinA 1.8s cubic-bezier(.2,.8,.2,1)}
 .rose.rb{animation:spinB 1.8s cubic-bezier(.2,.8,.2,1)}
 .whale-hit.wa .whale{animation:jumpA 1.4s ease-in-out,whale 3s ease-in-out 1.4s infinite}
