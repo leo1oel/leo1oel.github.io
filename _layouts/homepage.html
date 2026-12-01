@@ -29,11 +29,11 @@
     <link rel="stylesheet" href="./assets/css/pub.css">
     <link rel="stylesheet" href="./assets/css/nav.css">
     <link rel="stylesheet" href="./assets/css/decorative.css">
-    
+
     <script src="./assets/js/github-stars.js"></script>
     <script type="text/javascript" src="./assets/js/jquery.js"></script>
     <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
-    
+
     <script type="text/javascript">
       function toggle_vis(id) {
           var e = document.getElementById(id);
@@ -55,11 +55,8 @@
       }
    </script>
 
-    <!-- 添加打字机效果和动画的JavaScript -->
     <script>
-        // 页面加载完成后执行
         document.addEventListener('DOMContentLoaded', function() {
-            // 创建滚动进度条
             function createScrollIndicator() {
                 const indicator = document.createElement('div');
                 indicator.className = 'scroll-indicator';
@@ -68,7 +65,6 @@
                 indicator.appendChild(progress);
                 document.body.appendChild(indicator);
 
-                // 更新滚动进度
                 window.addEventListener('scroll', function() {
                     const scrolled = window.pageYOffset;
                     const maxHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -77,25 +73,23 @@
                 });
             }
 
-            // 创建浮动气泡
             function createFloatingBubbles() {
                 const container = document.createElement('div');
                 container.className = 'floating-bubbles';
-                
+
                 for (let i = 0; i < 8; i++) {
                     const bubble = document.createElement('div');
                     bubble.className = 'bubble';
                     container.appendChild(bubble);
                 }
-                
+
                 document.body.appendChild(container);
             }
 
-            // 为每个section的标题添加打字机效果
             function typeWriter(element, text, speed = 100) {
                 let i = 0;
                 element.innerHTML = '';
-                
+
                 function type() {
                     if (i < text.length) {
                         element.innerHTML += text.charAt(i);
@@ -106,18 +100,14 @@
                 type();
             }
 
-            // 添加视差滚动效果（头像相关效果已移除）
             function addParallaxEffect() {
-                // 头像浮动效果已移除，保留其他可能的视差效果
             }
 
-            // 添加鼠标移动的视觉效果（轻微）
             function addMouseEffect() {
                 document.addEventListener('mousemove', function(e) {
                     const cursor = e.clientX / window.innerWidth;
                     const cursorY = e.clientY / window.innerHeight;
-                    
-                    // 为背景添加轻微的移动效果
+
                     const wrapper = document.querySelector('.wrapper');
                     if (wrapper) {
                         const moveX = (cursor - 0.5) * 5;
@@ -127,7 +117,6 @@
                 });
             }
 
-            // 添加随机闪烁的装饰元素
             function addSparkles() {
                 function createSparkle() {
                     const sparkle = document.createElement('div');
@@ -139,9 +128,9 @@
                     sparkle.style.pointerEvents = 'none';
                     sparkle.style.zIndex = '1000';
                     sparkle.style.animation = 'sparkle-fade 3s ease-out forwards';
-                    
+
                     document.body.appendChild(sparkle);
-                    
+
                     setTimeout(() => {
                         if (sparkle.parentNode) {
                             sparkle.parentNode.removeChild(sparkle);
@@ -149,10 +138,8 @@
                     }, 3000);
                 }
 
-                // 每8秒添加一个闪烁效果
                 setInterval(createSparkle, 8000);
-                
-                // 添加CSS动画
+
                 const style = document.createElement('style');
                 style.textContent = `
                     @keyframes sparkle-fade {
@@ -182,7 +169,7 @@
                         let size = Math.max(rect.width, rect.height);
                         let x = e.clientX - rect.left - size / 2;
                         let y = e.clientY - rect.top - size / 2;
-                        
+
                         ripple.style.cssText = `
                             position: absolute;
                             width: ${size}px;
@@ -195,17 +182,17 @@
                             animation: ripple 0.6s ease-out;
                             pointer-events: none;
                         `;
-                        
+
                         this.style.position = 'relative';
                         this.style.overflow = 'hidden';
                         this.appendChild(ripple);
-                        
+
                         setTimeout(() => {
                             ripple.remove();
                         }, 600);
                     });
                 });
-                
+
                 // 添加波纹动画CSS
                 const rippleStyle = document.createElement('style');
                 rippleStyle.textContent = `
@@ -256,11 +243,11 @@
             margin-top: 20px;
         }
     </style>
-   
+
 
   </head>
   <body>
-    
+
     <div class="topnav">
 
       <a href="{{ site.affiliation_link }}"><img width="190" src="{{ site.affiliation_logo }}"></a>
@@ -272,9 +259,9 @@
       <a href="javascript:void(0);" class="icon" onclick="myFunction()">
         <i class="fa fa-bars"></i>
       </a>
-      
+
     </div>
-    
+
 
     <script src="./assets/js/vanilla-back-to-top.min.js"></script>
     <script>addBackToTop({
@@ -303,10 +290,10 @@
           color: white !important;
         }
     </style>
-    
+
     <div class="wrapper">
       <header>
-        
+
         {% if site.avatar %}
         <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
         {% endif %}
@@ -328,7 +315,7 @@
         <br>
         <email>{{ site.email2 }}</email>
         {% endif %}
-        
+
         <br>
         <br>
 
@@ -344,7 +331,7 @@
         {% if site.google_scholar %}
         <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}">
           <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
-        </a>  
+        </a>
         {% endif %}
 
         {% if site.cv_link %}
@@ -390,7 +377,7 @@
               var showAs = modiDate.getDate() + ". " + monthNames[modiDate.getMonth()] + " " + modiDate.getFullYear();
               document.write(showAs);
             </script>
-      </small> 
+      </small>
       {% endif %}
 
       {% if site.footnote %}
@@ -406,7 +393,7 @@
       </div>
       <!--{{ site.clustrmaps_id }}-->
       {% endif %}
-      
+
       </section>
       <footer>
         <div style="font: 12px/1.2 rgb(0, 170, 255) Pro, serif">
